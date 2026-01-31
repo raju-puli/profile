@@ -269,7 +269,7 @@ const Recentwork = () => {
 
   const handleImageError = useCallback((projectTitle: string) => {
     setImageErrors(prev => ({ ...prev, [projectTitle]: true }));
-  }, []);
+  }, [imageErrors]);
 
   useGSAP(() => {
     if (container.current) {
