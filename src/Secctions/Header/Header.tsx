@@ -27,7 +27,6 @@ const Header = () => {
 
     return (
         <section id="header" className="bg__secondary header-section" ref={container}>
-            <div className="spotlight header_spotlight" />
             <div className="header-background">
                 <div className="floating-shapes">
                     <div className="shape shape-1"></div>
@@ -60,9 +59,14 @@ const Header = () => {
                         </p>
 
                         <div className="header-buttons">
-                            <a href="/PuliRaju_Resume.pdf" download className="download-btn">
-                                <FaDownload className="btn-icon" />
-                                Download Resume
+                            <a
+                                href="/PuliRaju_Resume.pdf"
+                                download
+                                className="download-btn"
+                                aria-label="Download Puli Raju Resume as PDF"
+                            >
+                                <FaDownload className="btn-icon" aria-hidden="true" />
+                                <span>Download Resume</span>
                             </a>
                             <SocialHandles />
                         </div>
@@ -70,7 +74,7 @@ const Header = () => {
 
                     <div className="me-container">
                         <div className="image-wrapper">
-                            <img src={me} alt="Puli Raju" className="profile-image" />
+                            <img src={me} alt="Puli Raju" />
                             <div className="image-border"> </div>
                             <div className="status-indicator">
                                 <div className="pulse-dot"></div>

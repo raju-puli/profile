@@ -17,7 +17,7 @@ const Navbar = () => {
             <nav id="navbar" className={`flex__center ${showNavbar ? "drop" : ""}`}>
                 <div className="flex nav__routes">
                     {navigation.map((list: any, index: any) => (
-                        <Link to={list.id} smooth={true} spy={true} offset={-50} className="route" activeClass="active" key={index}>{list.name}</Link>
+                        <Link to={list.id} spy={true} offset={-50} className="route" activeClass="active" key={index}>{list.name}</Link>
                     ))}
                 </div>
                 <div className="flex__center">

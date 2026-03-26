@@ -31,6 +31,7 @@ const Contact = () => {
             <div className="container">
                 <div className="left__column">
                     <div className="box">
+                        <div className="spotlight_1" style={{ top: '-100px', left: '-100px' }} />
                         <div className="cluster">
                             <h2 className="sub__tilte">
                                 Let’s <span className="primary">create something</span> amazing together!
@@ -57,7 +58,7 @@ const Contact = () => {
                 </div>
 
                 <form action="https://getform.io/f/bvrrvxrb" method="POST" className="contact__form">
-                    <div className="spotlight" />
+                    <div className="spotlight_1 spotlight-pink" style={{ top: '-100px', right: '-100px' }} />
                     <h2 className="sub__title">
                         Let’s work <span className="primary">together!</span>
                     </h2>

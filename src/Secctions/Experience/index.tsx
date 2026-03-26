@@ -193,6 +193,8 @@ export default function Experience() {
         <div className="experience-grid">
           {filteredExperiences.map((exp) => (
             <div key={exp.id} className="experience-card">
+              <div className="spotlight_1 spotlight-pink" style={{ top: '-100px', left: '-100px' }} />
+              <div className="spotlight_1" style={{ top: '-100px', right: '-100px' }} />
               <div className="card-header">
                 <div className="role-info">
                   <h3 className="role-title">{exp.role}</h3>

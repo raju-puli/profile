@@ -56,7 +56,7 @@ const About = () => {
             // Education cards animation
             gsap.from(".education-item", {
                 opacity: 1,
-                y: 40,
+                y: 20,
                 duration: 0.8,
                 stagger: 0.3,
                 ease: "power2.out",
@@ -76,7 +76,7 @@ const About = () => {
 
                 {/* ===== Profile Section ===== */}
                 <div className="box self__start">
-                    <div className="spotlight" />
+                    <div className="spotlight_1 spotlight-pink" style={{ top: '-100px', left: '-100px' }} />
 
                     <div className="cluster">
                         <div className="flex user">
@@ -96,11 +96,19 @@ const About = () => {
                             A <span className="primary">Passionate</span> Developer
                         </h2>
 
-                        <p className="description">
+                        {/* <p className="description">
                             I build fast, scalable web and game applications by blending
                             clean architecture with thoughtful UI design.
                             I enjoy solving complex problems and delivering
                             high-impact digital experiences.
+                        </p> */}
+                        <p className="description">
+                            Focused on clean code, performance, and user experience
+                            {/* Building scalable apps with clean code & smart UI */}
+                            {/* Crafting fast, scalable web & game experiences
+                            Clean architecture. Powerful experiences.
+                            Turning complex ideas into smooth digital products
+                            Scalable apps. Thoughtful UI. Real impact */}
                         </p>
                     </div>
 
@@ -109,10 +117,10 @@ const About = () => {
 
                 {/* ===== Code + Motivation ===== */}
                 <div className="col-2 box">
-                    <div className="spotlight" />
+                    <div className="spotlight_1" style={{ top: '-100px', right: '-100px' }} />
 
                     <div className="flex row cluster">
-                        <CodeBlock code={code} language="javascript" />
+                        {/* <CodeBlock code={code} language="javascript" /> */}
 
                         <div className="my__drive">
                             <h2 className="sub__title">
@@ -123,6 +131,59 @@ const About = () => {
                                 performant interfaces. From landing pages to real-time games,
                                 I focus on usability, scalability, and smooth interactions.
                             </p>
+                        </div>
+
+
+                        <div className="code-window">
+                            <div className="code-bar">
+                                <div className="code-dot r"></div>
+                                <div className="code-dot y"></div>
+                                <div className="code-dot g"></div>
+
+                                <span
+                                    style={{
+                                        fontFamily: "var(--font-mono)",
+                                        fontSize: "11px",
+                                        color: "var(--text-dim)",
+                                        marginLeft: "8px",
+                                    }}
+                                >
+                                    developer.js
+                                </span>
+                            </div>
+
+                            <div className="code-body">
+                                <span className="c-kw">const</span>{" "}
+                                <span className="c-obj">developer</span> = {"{"}
+                                <br />
+
+                                &nbsp;&nbsp;
+                                <span className="c-fn">name</span>:{" "}
+                                <span className="c-str">"Puli Raju"</span>,
+                                <br />
+
+                                &nbsp;&nbsp;
+                                <span className="c-fn">role</span>:{" "}
+                                <span className="c-str">"Frontend & Game Dev"</span>,
+                                <br />
+
+                                &nbsp;&nbsp;
+                                <span className="c-fn">hobby</span>: () =&gt; {"{"}
+                                <br />
+
+                                &nbsp;&nbsp;&nbsp;&nbsp;
+                                <span className="c-cmt">// eat(); sleep();</span>
+                                <br />
+
+                                &nbsp;&nbsp;&nbsp;&nbsp;
+                                <span className="c-cmt">// code(); repeat();</span>
+                                <br />
+
+                                &nbsp;&nbsp;{"}"}
+                                <br />
+
+                                {"}"}
+                            </div>
                         </div>
                     </div>
 
@@ -135,6 +196,7 @@ const About = () => {
 
                 {/* ===== Tech Stack ===== */}
                 <div className="col-2 box">
+                    <div className="spotlight_1" style={{ top: '-100px', left: '-100px' }} />
                     <div className="cluster">
                         <div className="column">
                             <h2 className="sub__title">
@@ -160,25 +222,37 @@ const About = () => {
 
                 {/* ===== Education ===== */}
                 <div className="box education-container" ref={educationRef}>
-                    <div className="spotlight" />
+                    <div className="spotlight_1 spotlight-pink" style={{ top: '-100px', right: '-100px' }} />
 
                     <div className="cluster">
                         <h2 className="sub__title">
                             My <span className="primary">Education</span>
                         </h2>
+                        <p className="description">
+                            Rooted in computer science
+                        </p>
 
                         <div className="education-grid">
-
                             {[
                                 {
                                     degree: "M.Sc in Computer Science",
-                                    college: "Government City College, Hyderabad",
-                                    gpa: "7.0 / 10 CGPA",
+                                    college: "Government City College, Hyderabad, Telangana, India",
+                                    gpa: "7.1 / 10 CGPA",
                                 },
                                 {
-                                    degree: "B.Sc in Computer Science",
-                                    college: "SR & BGNR Government Degree College, Khammam",
+                                    degree: "B.Sc (MECS)",
+                                    college: "SR & BGNR Government Degree College, Khammam, Telangana, India",
                                     gpa: "7.32 / 10 CGPA",
+                                },
+                                {
+                                    degree: "CSE (Vocational)",
+                                    college: "ASR Govt Juniour College, Khammam, Telangana, India",
+                                    gpa: "785 / 1000 Marks",
+                                },
+                                {
+                                    degree: "10th - SSC",
+                                    college: "ZPSS High School, Khammam, Telangana, India",
+                                    gpa: "7.5 / 10 GPA",
                                 },
                             ].map((edu, index) => (
                                 <div key={index} className="education-item">

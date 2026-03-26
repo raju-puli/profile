@@ -15,7 +15,7 @@ const Loader = () => {
             zIndex: 500,
             background: "var(--bg-base)"
         }}>
-            <BounceLoading fill="#5100ff" />
+            <BounceLoading fill="#4a1fff" />
         </div>
     )
 }

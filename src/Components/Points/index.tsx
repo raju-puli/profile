@@ -18,7 +18,7 @@ const Points = () => {
       ([entry]) => {
         if (entry.isIntersecting && !startCount) {
           setStartCount(true);
-          setTimeout(() => setExperience(3.9), 200);
+          setTimeout(() => setExperience(4), 200);
           setTimeout(() => setProjects(15), 400);
           setTimeout(() => setTechnologies(10), 1000);
         }

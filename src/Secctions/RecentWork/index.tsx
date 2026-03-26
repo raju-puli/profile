@@ -342,6 +342,7 @@ const Recentwork = () => {
               key={index}
               className={`pagination-bullet ${index === activeIndex ? "active" : ""}`}
               aria-label={`Go to project ${index + 1}`}
+              aria-current={index === activeIndex ? "true" : undefined}
               onClick={() => swiperRef.current?.slideToLoop(index)}
             ></button>
           ))}
